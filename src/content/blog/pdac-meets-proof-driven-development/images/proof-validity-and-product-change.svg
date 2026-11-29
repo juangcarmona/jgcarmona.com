@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="570" viewBox="0 0 1200 570" role="img" aria-labelledby="title desc">
+<title id="title">A valid historical proof can stop supporting current product intent</title>
+<desc id="desc">The original booking policy permits confirmation up to 60 days. A reviewed Product Change reduces the limit to 30 days. The historical lead-60 wrapper and its proof remain valid for the old contract, but accepting day 31 conflicts with the current policy. A new lead-30 wrapper is verified separately.</desc>
+<defs>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M 24 0 L 0 0 0 24" fill="none" stroke="#cadcfc" stroke-width="0.5"/></pattern>
+ <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1e3a8a"/></marker>
+ <style>text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;fill:#1f2328}.heading{font-size:25px;font-weight:700;fill:#0f2560}.label{font-size:15px;font-weight:700;letter-spacing:1px;fill:#1e3a8a}.body{font-size:19px}.small{font-size:16px}.mono{font-family:ui-monospace,monospace;font-size:19px}.box{fill:#fdfdfc;stroke:#1e3a8a;stroke-width:2;rx:10}.line{fill:none;stroke:#1e3a8a;stroke-width:2;marker-end:url(#arrow)}</style>
+</defs>
+<rect width="1200" height="570" fill="#fdfdfc"/><rect width="1200" height="570" fill="url(#grid)"/>
+<text x="40" y="48" class="heading">The proof is valid. Which product does it describe?</text>
+<text x="40" y="83" class="small">Research booking fixture · selected lead-time property · non-normative illustration</text>
+<rect x="40" y="118" width="320" height="136" class="box"/>
+<text x="60" y="150" class="label">ORIGINAL INTENT · BR-A</text>
+<text x="60" y="186" class="body">Confirm within 60 days.</text>
+<text x="60" y="222" class="mono">lead = 60</text>
+<path d="M 360 186 H 425" class="line"/>
+<rect x="430" y="118" width="330" height="136" class="box"/>
+<text x="450" y="150" class="label">HISTORICAL WRAPPER</text>
+<text x="450" y="186" class="mono">Current: lead = 60</text>
+<text x="450" y="222" class="body">Verified for this contract.</text>
+<path d="M 760 186 H 825" class="line"/>
+<rect x="830" y="118" width="330" height="136" class="box"/>
+<text x="850" y="150" class="label">AFTER THE CHANGE</text>
+<text x="850" y="186" class="body">Still accepts day 31.</text>
+<text x="850" y="222" class="body">Old proof still valid.</text>
+<path d="M 200 254 V 347" class="line"/>
+<rect x="58" y="275" width="284" height="48" rx="8" fill="#1e3a8a"/>
+<text x="75" y="305" style="fill:#fdfdfc;font-size:15px;font-weight:600">CHG-LEAD · reviewed intent</text>
+<rect x="40" y="352" width="320" height="136" class="box" style="stroke:#b7791f"/>
+<text x="60" y="384" class="label">CURRENT INTENT · BR-A</text>
+<text x="60" y="420" class="body">Confirm within 30 days.</text>
+<text x="60" y="456" class="mono">lead = 30</text>
+<path d="M 360 420 H 425" class="line"/>
+<rect x="430" y="352" width="330" height="136" class="box"/>
+<text x="450" y="384" class="label">NEW WRAPPER</text>
+<text x="450" y="420" class="mono">Current: lead = 30</text>
+<text x="450" y="456" class="body">Verified separately.</text>
+<path d="M 760 420 H 825" class="line"/>
+<rect x="830" y="352" width="330" height="136" class="box"/>
+<text x="850" y="384" class="label">CURRENT BEHAVIOUR</text>
+<text x="850" y="420" class="body">Rejects day 31.</text>
+<text x="850" y="456" class="body">Matches this decision.</text>
+<path d="M 995 254 V 347" stroke="#b7791f" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+<rect x="815" y="274" width="360" height="51" rx="8" fill="#fdfdfc" stroke="#b7791f"/>
+<text x="830" y="296" class="small">Accepting day 31 conflicts with</text><text x="830" y="316" class="small">current intent, despite the old proof.</text>
+<text x="40" y="537" class="small">Other guards and assumptions are held fixed. Proof validity and applicability are separate questions.</text>
+</svg>
